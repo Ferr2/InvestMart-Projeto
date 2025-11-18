@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestMart - Mercado</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Invest<span class="highlight">Mart</span></div>
+        <nav>
+            <a href="index.html">Mercado</a>
+            <a href="trading.html">Negociação</a>
+            <a href="#">Ajuda</a>
+        </nav>
+        <div class="auth-buttons">
+            <button class="btn btn-login" onclick="location.href='login.html'">Login</button>
+            <button class="btn btn-primary" onclick="location.href='conta.html'">Conta</button>
+        </div>
+    </header>
+    
+    <div class="main-layout-wrapper">
+        
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <span class="icon">🏠</span> Dashboard
+                </a>
+                <a href="conta.html" class="nav-item">
+                    <span class="icon">👤</span> Perfil
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">💳</span> Minha Carteira
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">📈</span> Histórico de Ordens
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">🔔</span> Notificações
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">⚙️</span> Configurações
+                </a>
+                <a href="login.html" class="nav-item logout">
+                    <span class="icon">➡️</span> Sair
+                </a>
+            </nav>
+        </aside>
+
+        <main class="content-wrapper">
+            
+            <section class="hero-section">
+                <h1>Invista no Futuro com Invest<span class="highlight">Mart</span></h1>
+                <p>A plataforma mais rápida e segura para comprar e vender ativos digitais.</p>
+                <button class="btn btn-hero" onclick="location.href='quiz.html'">Comece a Investir</button>
+            </section>
+
+            <section class="asset-table-section">
+                <h2>Principais Ativos</h2>
+                <table class="asset-table">
+                    <thead>
+                        <tr>
+                            <th>Ativo</th>
+                            <th>Preço (USD)</th>
+                            <th>Mudança (24h)</th>
+                            <th>Volume (24h)</th>
+                            <th>Gráfico</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bitcoin (BTC)</td>
+                            <td>$ 68,500.45</td>
+                            <td class="up">+ 3.45%</td>
+                            <td>$ 35 B</td>
+                            <td><div class="sparkline-chart"></div></td> 
+                            <td><button class="btn btn-primary" onclick="location.href='trading.html'">Negociar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Ethereum (ETH)</td>
+                            <td>$ 3,920.12</td>
+                            <td class="up">+ 1.88%</td>
+                            <td>$ 18 B</td>
+                            <td><div class="sparkline-chart"></div></td>
+                            <td><button class="btn btn-primary" onclick="location.href='trading.html'">Negociar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Binance Coin (BNB)</td>
+                            <td>$ 598.70</td>
+                            <td class="down">- 1.15%</td>
+                            <td>$ 2 B</td>
+                            <td><div class="sparkline-chart"></div></td>
+                            <td><button class="btn btn-primary" onclick="location.href='trading.html'">Negociar</button></td>
+                        </tr>
+                        <tr>
+                            <td>Solana (SOL)</td>
+                            <td>$ 145.30</td>
+                            <td class="up">+ 5.01%</td>
+                            <td>$ 3 B</td>
+                            <td><div class="sparkline-chart"></div></td>
+                            <td><button class="btn btn-primary" onclick="location.href='trading.html'">Negociar</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
